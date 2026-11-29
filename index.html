@@ -5,6 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title id="pageTitleTag">VibeShop | Premium Store Pakistan</title>
     <meta name="description" id="pageMetaDesc" content="VibeShop Pakistan — Trending Tech, Home Gadgets & Accessories with Open Parcel Inspection and Express Delivery.">
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1754344512961839');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1754344512961839&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet">
@@ -1173,6 +1192,15 @@
         let introRunToken = 0;
         let welcomeVoicePlayedToken = 0;
 
+        /* META PIXEL TRACKING HELPER */
+        function trackPixelEvent(eventName, params = {}) {
+            try {
+                if (typeof window.fbq === 'function') {
+                    window.fbq('track', eventName, params);
+                }
+            } catch (_) {}
+        }
+
         /* DESKTOP CURSOR THEME AURA */
         function initCursorThemeAura() {
             const aura = document.getElementById('vibeCursorAura');
@@ -1859,11 +1887,21 @@
             if (!product) return;
             selectedProductForDetail = product;
 
+            const priceNum = Number(product.price) || 0;
+            trackPixelEvent('ViewContent', {
+                content_name: product.title || 'Product',
+                content_category: product.category || 'General',
+                content_ids: [product.cloudDocId || product.id || ''],
+                content_type: 'product',
+                value: priceNum,
+                currency: 'PKR'
+            });
+
             document.getElementById('detailCategory').innerText = product.category || 'General';
             document.getElementById('detailStockLeftBadge').innerHTML = `<i class="fa-solid fa-bolt text-amber-400"></i> ${escapeHtml(getStockLeftBadgeText(product, prodIndex))}`;
             document.getElementById('detailSoldBadge').innerHTML = `<i class="fa-solid fa-fire-flame-curved text-emerald-400"></i> ${escapeHtml(getProductSoldLabel(product))}`;
             document.getElementById('detailTitle').innerText = product.title || '';
-            document.getElementById('detailPrice').innerText = `Rs. ${(Number(product.price) || 0).toLocaleString()}`;
+            document.getElementById('detailPrice').innerText = `Rs. ${priceNum.toLocaleString()}`;
             document.getElementById('detailDesc').innerText = product.description || '';
 
             renderDetailMediaGallery(product.mediaList);
@@ -1994,6 +2032,7 @@
 
         function handleContactSubmit(e) {
             e.preventDefault();
+            trackPixelEvent('Contact');
             const text = `📬 *VIBESHOP SUPPORT QUERY* 📬\n\n*Name:* ${document.getElementById('contactName').value}\n*Phone:* ${document.getElementById('contactPhone').value}\n*Message:* ${document.getElementById('contactMsg').value}`;
             window.open(`https://wa.me/${MERCHANT_WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank');
             e.target.reset();
@@ -2004,6 +2043,15 @@
             const existing = cart.find(i => (i.cloudDocId === selectedProductForDetail.cloudDocId || i.id === selectedProductForDetail.id));
             if (existing) existing.qty += 1;
             else cart.push({ ...selectedProductForDetail, qty: 1 });
+
+            trackPixelEvent('AddToCart', {
+                content_name: selectedProductForDetail.title || 'Product',
+                content_ids: [selectedProductForDetail.cloudDocId || selectedProductForDetail.id || ''],
+                content_type: 'product',
+                value: Number(selectedProductForDetail.price) || 0,
+                currency: 'PKR'
+            });
+
             updateCartBadge();
             toggleCartDrawer();
         }
@@ -2011,11 +2059,23 @@
         function buyNowCurrent() {
             if (!selectedProductForDetail) return;
             checkoutItem = { ...selectedProductForDetail, qty: 1 };
+            trackPixelEvent('AddToCart', {
+                content_name: selectedProductForDetail.title || 'Product',
+                content_ids: [selectedProductForDetail.cloudDocId || selectedProductForDetail.id || ''],
+                content_type: 'product',
+                value: Number(selectedProductForDetail.price) || 0,
+                currency: 'PKR'
+            });
             openCheckoutModal();
         }
 
         function orderViaWhatsApp() {
             if (!selectedProductForDetail) return;
+            trackPixelEvent('InitiateCheckout', {
+                content_name: selectedProductForDetail.title || 'Product',
+                value: Number(selectedProductForDetail.price) || 0,
+                currency: 'PKR'
+            });
             const text = `Hi VibeShop! I want to order:\n\n*Item:* ${selectedProductForDetail.title}\n*Price:* Rs. ${Number(selectedProductForDetail.price) || 0}`;
             window.open(`https://wa.me/${MERCHANT_WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank');
         }
@@ -2080,6 +2140,12 @@
         function openCheckoutModal() {
             let items = checkoutItem ? [checkoutItem] : cart;
             if (items.length === 0) return;
+            const subtotal = items.reduce((sum, item) => sum + ((Number(item.price) || 0) * (item.qty || 1)), 0);
+            trackPixelEvent('InitiateCheckout', {
+                num_items: items.reduce((sum, item) => sum + (item.qty || 1), 0),
+                value: subtotal,
+                currency: 'PKR'
+            });
             document.getElementById('cartDrawer').classList.add('hidden');
             updateCheckoutTotals();
             document.getElementById('checkoutModal').classList.remove('hidden');
@@ -2110,6 +2176,13 @@
             };
 
             try { await db.collection('orders').add(newOrder); orders.unshift(newOrder); } catch (_) {}
+
+            trackPixelEvent('Purchase', {
+                value: subtotal + delivery,
+                currency: 'PKR',
+                content_type: 'product'
+            });
+
             if (!checkoutItem) cart = [];
             checkoutItem = null;
             updateCartBadge();
