@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title id="pageTitleTag">VibeShop | Premium Store Pakistan</title>
-    <meta name="description" id="pageMetaDesc" content="VibeShop Pakistan — Trending Tech, Home Gadgets & Accessories with Open Parcel Inspection and Express Delivery.">
+    <meta name="description" id="pageMetaDesc" content="VibeShop Pakistan — Trending Tech, Home Gadgets & Accessories with Open Parcel Inspection and Free Express Delivery.">
 
     <!-- Meta Pixel Code -->
     <script>
@@ -51,6 +51,7 @@
             }
         }
     </script>
+    <style id="vibeDynamicThemeStyle"></style>
     <style>
         .custom-scrollbar::-webkit-scrollbar { width: 4px; height: 4px; }
         .custom-scrollbar::-webkit-scrollbar-track { background: #121212; }
@@ -365,9 +366,9 @@
         <!-- TOP ANNOUNCEMENT BAR -->
         <div class="bg-gradient-to-r from-zinc-900 via-neutral-900 to-zinc-900 text-slate-200 text-[10px] sm:text-xs py-2 px-2 sm:px-3 text-center border-b border-vibe-border flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
             <span class="bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-[9px] sm:text-[10px] px-2 py-0.5 rounded-full font-black uppercase tracking-wider flex items-center gap-1">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Express
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Free Delivery
             </span>
-            <span id="announcementBannerText" class="font-bold tracking-wide">🔥 Flat Rs. 250 Delivery | Only 5–6 Left on Hot Items!</span>
+            <span id="announcementBannerText" class="font-bold tracking-wide">🚚 FREE Delivery on All Products | Open Parcel Inspection!</span>
             <div class="bg-black/60 border border-vibe-border px-2 py-0.5 rounded font-mono text-[10px] sm:text-[11px] text-amber-400 font-bold flex items-center gap-1">
                 <i class="fa-solid fa-clock text-amber-400 text-[10px]"></i> <span id="topTimer">02h : 45m : 12s</span>
             </div>
@@ -419,13 +420,13 @@
                     <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 relative z-10 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-5">
                         <div class="max-w-2xl w-full">
                             <div id="heroBadgeText" class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 text-white px-2.5 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold mb-2.5 tracking-wide">
-                                <i class="fa-solid fa-bolt text-amber-400"></i> Next-Gen Smart Shopping Experience
+                                <i class="fa-solid fa-bolt text-amber-400"></i> Free Delivery Nationwide • Open Parcel
                             </div>
                             <h1 id="heroMainHeading" class="text-2xl sm:text-5xl font-black uppercase tracking-tight text-white mb-2 sm:mb-3 leading-tight">
                                 ELEVATE YOUR <br><span class="text-slate-400">DAILY VIBE</span>
                             </h1>
                             <p id="heroSubHeading" class="text-slate-400 text-xs sm:text-base leading-relaxed mb-4 sm:mb-5 font-normal">
-                                Top Trending Tech, Home Gadgets & Accessories in Pakistan.
+                                Top Trending Tech, Home Gadgets & Accessories in Pakistan with FREE Delivery.
                             </p>
                             <!-- Search Bar + Voice Search -->
                             <div class="relative max-w-md mx-auto sm:mx-0 flex items-center bg-black border border-vibe-border rounded-xl px-3 py-1.5 sm:py-2 focus-within:border-white transition">
@@ -458,10 +459,10 @@
                 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 -mt-3 sm:-mt-5 relative z-20 mb-6 sm:mb-8">
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3">
                         <div class="bg-vibe-card border border-vibe-border p-3 sm:p-4 rounded-2xl flex items-center gap-2.5 sm:gap-3">
-                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center text-sm sm:text-lg flex-shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center text-sm sm:text-lg flex-shrink-0"><i class="fa-solid fa-truck-fast"></i></div>
                             <div>
-                                <h4 class="font-bold text-white text-xs">100% Verified Quality</h4>
-                                <p class="text-[10px] text-slate-400">Tested products before dispatch</p>
+                                <h4 id="trustDeliveryHeading" class="font-bold text-white text-xs">100% Free Delivery</h4>
+                                <p id="trustDeliverySub" class="text-[10px] text-slate-400">Zero shipping fee across all products</p>
                             </div>
                         </div>
                         <div class="bg-vibe-card border border-vibe-border p-3 sm:p-4 rounded-2xl flex items-center gap-2.5 sm:gap-3">
@@ -556,11 +557,17 @@
                             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                                 <span id="detailCategory" class="text-[10px] sm:text-xs font-black text-slate-500 uppercase tracking-widest">Category</span>
                                 <div class="flex items-center gap-1.5 flex-wrap">
+                                    <span id="detailDeliveryBadge" class="inline-flex items-center gap-1 bg-emerald-500/15 text-emerald-300 border border-emerald-500/35 text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                                        <i class="fa-solid fa-truck-fast text-emerald-400"></i> Free Delivery
+                                    </span>
+                                    <span id="detailCustomBadge" class="inline-flex items-center gap-1 bg-violet-500/15 text-violet-300 border border-violet-500/35 text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                                        <i class="fa-solid fa-award text-violet-400"></i> FREE DELIVERY
+                                    </span>
                                     <span id="detailStockLeftBadge" class="inline-flex items-center gap-1 bg-amber-500/15 text-amber-300 border border-amber-500/35 text-[11px] font-extrabold px-2.5 py-1 rounded-full">
                                         <i class="fa-solid fa-bolt text-amber-400"></i> Only 6 left
                                     </span>
-                                    <span id="detailSoldBadge" class="inline-flex items-center gap-1 bg-emerald-500/15 text-emerald-300 border border-emerald-500/35 text-[11px] font-extrabold px-2.5 py-1 rounded-full">
-                                        <i class="fa-solid fa-fire-flame-curved text-emerald-400"></i> 1.1k+ Sold
+                                    <span id="detailSoldBadge" class="inline-flex items-center gap-1 bg-sky-500/15 text-sky-300 border border-sky-500/35 text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                                        <i class="fa-solid fa-fire-flame-curved text-sky-400"></i> 1.1k+ Sold
                                     </span>
                                 </div>
                             </div>
@@ -568,6 +575,7 @@
                             
                             <div class="flex items-baseline gap-3 mt-2.5">
                                 <span id="detailPrice" class="text-2xl sm:text-3xl font-black text-white">Rs. 0</span>
+                                <span id="detailOrigPrice" class="hidden text-sm line-through text-slate-500"></span>
                             </div>
 
                             <!-- Trust Highlights -->
@@ -582,8 +590,8 @@
                                 <div class="flex items-center gap-2.5 pt-2 border-t border-vibe-border/60">
                                     <i class="fa-solid fa-truck-fast text-emerald-400 text-base flex-shrink-0"></i>
                                     <div>
-                                        <span class="font-bold text-white block">Fast Delivery Guarantee</span>
-                                        <span class="text-[10px] text-slate-400">Estimated delivery within 2 to 3 business days across Pakistan.</span>
+                                        <span id="detailDeliveryGuaranteeTitle" class="font-bold text-white block">Free Express Delivery Guarantee</span>
+                                        <span id="detailDeliveryGuaranteeSub" class="text-[10px] text-slate-400">Rs. 0 Delivery Charges • Estimated delivery within 2 to 3 business days across Pakistan.</span>
                                     </div>
                                 </div>
                             </div>
@@ -743,14 +751,17 @@
                         </div>
                     </div>
 
-                    <!-- LUMEN AI ADMIN HUB WITH IMAGE ATTACHMENT -->
+                    <!-- LUMEN AI FULL-ACCESS ADMIN HUB -->
                     <div id="lumenAdminHub" class="bg-vibe-card rounded-3xl border border-slate-600/50 p-4 sm:p-6 shadow-2xl space-y-5">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-vibe-border pb-4">
                             <div class="flex items-center gap-3">
                                 <img src="./cuterobot.png" alt="Lumen AI" class="w-11 h-11 rounded-2xl object-cover border border-slate-400/50 shadow-lg">
                                 <div>
-                                    <h3 class="text-sm sm:text-xl font-black text-white uppercase">Lumen AI Command & Approval Hub</h3>
-                                    <p class="text-[11px] text-slate-400">Pic bhej kar ya text command de kar Lumen ko samjhayein — preview & approval ke baad apply hoga.</p>
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <h3 class="text-sm sm:text-xl font-black text-white uppercase">Lumen AI Full-Access Control Hub</h3>
+                                        <span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[9px] font-black uppercase px-2 py-0.5 rounded-full">Full Store Access • Approval Required</span>
+                                    </div>
+                                    <p class="text-[11px] text-slate-400">Delivery fee, all product prices/discounts, badges, descriptions, banners ya theme kuch bhi customize karein — sirf aapke Approve ke baad live hoga.</p>
                                 </div>
                             </div>
                             <div class="flex items-center gap-4 text-xs bg-black border border-vibe-border px-4 py-2 rounded-2xl">
@@ -764,10 +775,11 @@
 
                         <div class="space-y-3">
                             <div class="flex flex-wrap gap-1.5">
-                                <button type="button" onclick="setLumenAdminCommand('Is picture ko dekh kar store ke liye best banner aur offer plan banao')" class="bg-black hover:bg-zinc-900 border border-vibe-border text-[11px] text-slate-300 px-2.5 py-1.5 rounded-xl">Pic Banner Plan</button>
-                                <button type="button" onclick="setLumenAdminCommand('VibeShop par 25% discount campaign laga do')" class="bg-black hover:bg-zinc-900 border border-vibe-border text-[11px] text-slate-300 px-2.5 py-1.5 rounded-xl">25% Discount Campaign</button>
-                                <button type="button" onclick="setLumenAdminCommand('Homepage ka hero banner change karo')" class="bg-black hover:bg-zinc-900 border border-vibe-border text-[11px] text-slate-300 px-2.5 py-1.5 rounded-xl">Hero Banner Update</button>
+                                <button type="button" onclick="setLumenAdminCommand('All products par delivery free kar do aur Free Delivery badge laga do')" class="bg-black hover:bg-zinc-900 border border-emerald-500/40 text-[11px] text-emerald-300 px-2.5 py-1.5 rounded-xl">All Free Delivery + Badge</button>
+                                <button type="button" onclick="setLumenAdminCommand('Sab products par 20% discount laga do')" class="bg-black hover:bg-zinc-900 border border-vibe-border text-[11px] text-slate-300 px-2.5 py-1.5 rounded-xl">All 20% Off</button>
+                                <button type="button" onclick="setLumenAdminCommand('Sab products par VIP Choice badge add karo')" class="bg-black hover:bg-zinc-900 border border-vibe-border text-[11px] text-slate-300 px-2.5 py-1.5 rounded-xl">Custom Product Badge</button>
                                 <button type="button" onclick="setLumenAdminCommand('Sab products ki descriptions professional bana do')" class="bg-black hover:bg-zinc-900 border border-vibe-border text-[11px] text-slate-300 px-2.5 py-1.5 rounded-xl">Pro Descriptions</button>
+                                <button type="button" onclick="setLumenAdminCommand('Store ka theme emerald luxury aur hero banner update karo')" class="bg-black hover:bg-zinc-900 border border-vibe-border text-[11px] text-slate-300 px-2.5 py-1.5 rounded-xl">Theme & Hero Update</button>
                             </div>
 
                             <!-- Attached Image Preview Strip -->
@@ -789,16 +801,16 @@
                                 <button type="button" onclick="document.getElementById('lumenAdminImageInput').click()" title="Pic Attach Karein" class="bg-zinc-900 hover:bg-zinc-800 border border-vibe-border text-slate-200 text-xs font-bold px-3.5 py-2.5 rounded-xl flex items-center justify-center gap-1.5 flex-shrink-0 transition">
                                     <i class="fa-solid fa-image text-sky-400"></i> <span>Attach Pic</span>
                                 </button>
-                                <input type="text" id="lumenAdminCommandInput" placeholder="Pic attach karke ya likh kar Lumen ko samjhayein..." class="flex-grow bg-black border border-vibe-border focus:border-white rounded-xl px-3.5 py-2.5 text-xs text-white outline-none">
+                                <input type="text" id="lumenAdminCommandInput" placeholder="e.g. All products free delivery, 15% discount, badge 'Best Seller', ya theme change..." class="flex-grow bg-black border border-vibe-border focus:border-white rounded-xl px-3.5 py-2.5 text-xs text-white outline-none">
                                 <button type="submit" id="lumenAdminSubmitBtn" class="bg-white hover:bg-slate-200 text-black font-extrabold text-xs uppercase px-4 py-2.5 rounded-xl flex items-center justify-center gap-1.5 flex-shrink-0">
-                                    <i class="fa-solid fa-wand-magic-sparkles"></i> Run Lumen Plan
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i> Preview Change
                                 </button>
                             </form>
                             <div id="lumenAdminReplyBox" class="hidden bg-black border border-slate-600/50 rounded-2xl p-3.5 text-xs text-slate-200 whitespace-pre-line"></div>
                         </div>
 
                         <div class="space-y-2.5">
-                            <h4 class="text-xs font-black text-amber-400 uppercase tracking-wider">Pending Approvals</h4>
+                            <h4 class="text-xs font-black text-amber-400 uppercase tracking-wider">Pending Approvals (Approve dabane par hi live apply hoga)</h4>
                             <div id="lumenPendingApprovalsList" class="space-y-2.5 text-xs"></div>
                         </div>
 
@@ -846,7 +858,7 @@
         <div class="text-[10px] leading-tight min-w-0">
             <p class="text-white font-bold truncate" id="popupName">Ali from Lahore</p>
             <p class="text-slate-400 truncate" id="popupMsg">purchased item</p>
-            <span class="text-[9px] text-emerald-400 font-semibold block mt-0.5">Verified Order</span>
+            <span class="text-[9px] text-emerald-400 font-semibold block mt-0.5">Verified Order • Free Delivery</span>
         </div>
     </div>
 
@@ -943,13 +955,14 @@
             </div>
             <div class="bg-zinc-900 border-b border-vibe-border p-3 px-4 text-xs space-y-1">
                 <div class="flex justify-between font-bold text-[10px]">
-                    <span id="shippingProgressText" class="text-slate-200">Flat Rs. 250 Delivery • Zero COD Fee</span>
-                    <span id="shippingPercent" class="text-emerald-400">Flat</span>
+                    <span id="shippingProgressText" class="text-emerald-300">🎉 FREE Delivery Unlocked on All Products • Zero COD Fee</span>
+                    <span id="shippingPercent" class="text-emerald-400">FREE</span>
                 </div>
             </div>
             <div id="cartItemsContainer" class="flex-grow overflow-y-auto p-4 space-y-3 custom-scrollbar"></div>
             <div id="cartFooter" class="p-4 border-t border-vibe-border bg-black space-y-3 hidden">
-                <div class="flex justify-between text-sm font-black text-white"><span>Total Bill:</span> <span id="cartGrandTotal">Rs. 250</span></div>
+                <div class="flex justify-between text-xs text-emerald-400 font-bold"><span>Delivery Fee:</span> <span id="cartDeliveryLabel">FREE (Rs. 0)</span></div>
+                <div class="flex justify-between text-sm font-black text-white"><span>Total Bill:</span> <span id="cartGrandTotal">Rs. 0</span></div>
                 <button onclick="openCheckoutModal()" class="w-full bg-white text-black font-extrabold text-xs uppercase py-3.5 rounded-xl">Proceed to Checkout</button>
             </div>
         </div>
@@ -1002,8 +1015,8 @@
 
                 <div class="p-3 bg-black rounded-2xl border border-vibe-border space-y-1 text-slate-300">
                     <div class="flex justify-between"><span>Subtotal:</span> <span id="checkoutSubtotal" class="font-bold text-white">Rs. 0</span></div>
-                    <div class="flex justify-between"><span>Delivery Fee:</span> <span id="checkoutDeliveryFee" class="font-bold text-white">Rs. 250</span></div>
-                    <div class="flex justify-between text-sm font-black text-white pt-1.5 border-t border-vibe-border"><span>Total:</span> <span id="checkoutGrandTotal">Rs. 250</span></div>
+                    <div class="flex justify-between"><span>Delivery Fee:</span> <span id="checkoutDeliveryFee" class="font-bold text-emerald-400">FREE (Rs. 0)</span></div>
+                    <div class="flex justify-between text-sm font-black text-white pt-1.5 border-t border-vibe-border"><span>Total:</span> <span id="checkoutGrandTotal">Rs. 0</span></div>
                 </div>
                 <button type="submit" class="w-full bg-white text-black font-extrabold uppercase py-3.5 rounded-xl shadow">Confirm & Place Order</button>
             </form>
@@ -1055,6 +1068,10 @@
                     </div>
                 </div>
                 <div>
+                    <label class="block font-semibold text-slate-300 mb-1">Custom Badge (Optional)</label>
+                    <input type="text" id="newProdBadge" placeholder="e.g. FREE DELIVERY / Best Seller" class="w-full bg-black border border-vibe-border text-white rounded-xl p-2.5 outline-none">
+                </div>
+                <div>
                     <label class="block font-semibold text-slate-300 mb-1">Description *</label>
                     <textarea id="newProdDesc" rows="3" required class="w-full bg-black border border-vibe-border text-white rounded-xl p-2.5 outline-none"></textarea>
                 </div>
@@ -1094,13 +1111,19 @@
                         <input type="text" id="editProdSold" placeholder="1.1k+ Sold" class="w-full bg-black border border-vibe-border text-white rounded-xl p-2.5 outline-none">
                     </div>
                 </div>
-                <div>
-                    <label class="block font-semibold text-slate-300 mb-1">Category</label>
-                    <select id="editProdCat" class="w-full bg-black border border-vibe-border text-white rounded-xl p-2.5 outline-none">
-                        <option value="Home & Kitchen">Home & Kitchen</option>
-                        <option value="Trending Gadgets">Trending Gadgets</option>
-                        <option value="Accessories">Accessories</option>
-                    </select>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div>
+                        <label class="block font-semibold text-slate-300 mb-1">Category</label>
+                        <select id="editProdCat" class="w-full bg-black border border-vibe-border text-white rounded-xl p-2.5 outline-none">
+                            <option value="Home & Kitchen">Home & Kitchen</option>
+                            <option value="Trending Gadgets">Trending Gadgets</option>
+                            <option value="Accessories">Accessories</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block font-semibold text-slate-300 mb-1">Custom Badge</label>
+                        <input type="text" id="editProdBadge" placeholder="e.g. FREE DELIVERY" class="w-full bg-black border border-vibe-border text-white rounded-xl p-2.5 outline-none">
+                    </div>
                 </div>
                 <div>
                     <label class="block font-semibold text-slate-300 mb-1">Description *</label>
@@ -1156,7 +1179,7 @@
 
         const ADMIN_EMAIL = 'mayanumer239@gmail.com';
         const ADMIN_PASS = 'umero2391.';
-        const BASE_DELIVERY_FEE = 250;
+        let currentDeliveryFee = 0;
         const COD_EXTRA_FEE = 0;
         const MERCHANT_WHATSAPP = '923114690687';
         const LUMEN_WORKER_URL = 'https://lumen-ai.mayanumer239.workers.dev/';
@@ -1172,6 +1195,7 @@
         let checkoutItem = null;
         let currentPaymentMethod = 'COD';
         let lumenAdminAttachedImage = null;
+        let globalProductBadge = 'FREE DELIVERY';
 
         let lumenChatHistory = JSON.parse(sessionStorage.getItem('lumen_chat_history') || '[]');
         let lumenPendingApprovals = JSON.parse(localStorage.getItem('lumen_pending_approvals') || '[]');
@@ -1188,6 +1212,70 @@
         let pendingWelcomeVoice = false;
         let introRunToken = 0;
         let welcomeVoicePlayedToken = 0;
+
+        function getEffectiveDeliveryFee() {
+            const fee = Number(currentDeliveryFee);
+            return Number.isFinite(fee) && fee >= 0 ? fee : 0;
+        }
+
+        function formatDeliveryLabel() {
+            const fee = getEffectiveDeliveryFee();
+            return fee === 0 ? 'FREE (Rs. 0)' : `Rs. ${fee.toLocaleString()}`;
+        }
+
+        function syncDeliveryUI() {
+            const fee = getEffectiveDeliveryFee();
+            const label = formatDeliveryLabel();
+            const isFree = fee === 0;
+
+            const progText = document.getElementById('shippingProgressText');
+            const progPct = document.getElementById('shippingPercent');
+            const cartDelivLbl = document.getElementById('cartDeliveryLabel');
+            const trustHeading = document.getElementById('trustDeliveryHeading');
+            const trustSub = document.getElementById('trustDeliverySub');
+            const detailDelivBadge = document.getElementById('detailDeliveryBadge');
+            const detailDelivTitle = document.getElementById('detailDeliveryGuaranteeTitle');
+            const detailDelivSub = document.getElementById('detailDeliveryGuaranteeSub');
+
+            if (progText) {
+                progText.textContent = isFree
+                    ? '🎉 FREE Delivery Unlocked on All Products • Zero COD Fee'
+                    : `🚚 ${label} Delivery Across Pakistan • Zero COD Fee`;
+            }
+            if (progPct) progPct.textContent = isFree ? 'FREE' : `Rs. ${fee}`;
+            if (cartDelivLbl) cartDelivLbl.textContent = label;
+            if (trustHeading) trustHeading.textContent = isFree ? '100% Free Delivery' : `Flat ${label} Delivery`;
+            if (trustSub) trustSub.textContent = isFree ? 'Zero shipping fee across all products' : 'Fast nationwide courier dispatch';
+            if (detailDelivBadge) {
+                detailDelivBadge.innerHTML = `<i class="fa-solid fa-truck-fast text-emerald-400"></i> ${isFree ? 'Free Delivery' : `Delivery: Rs. ${fee}`}`;
+            }
+            if (detailDelivTitle) {
+                detailDelivTitle.textContent = isFree ? 'Free Express Delivery Guarantee' : 'Express Delivery Guarantee';
+            }
+            if (detailDelivSub) {
+                detailDelivSub.textContent = `${isFree ? 'Rs. 0 Delivery Charges' : `Delivery Fee: Rs. ${fee}`} • Estimated delivery within 2 to 3 business days across Pakistan.`;
+            }
+        }
+
+        function getProductBadgeLabel(product) {
+            const custom = product && String(product.badge || '').trim();
+            if (custom) return custom;
+            if (globalProductBadge && String(globalProductBadge).trim()) return String(globalProductBadge).trim();
+            return getEffectiveDeliveryFee() === 0 ? 'FREE DELIVERY' : 'FEATURED';
+        }
+
+        function applyThemeColorsToDOM(themeCfg = {}) {
+            const styleEl = document.getElementById('vibeDynamicThemeStyle');
+            if (!styleEl) return;
+            const accent = themeCfg.accent || '#ffffff';
+            const cardBg = themeCfg.cardBg || '#121212';
+            const borderCol = themeCfg.borderCol || '#262626';
+            styleEl.textContent = `
+                .bg-vibe-card { background-color: ${cardBg} !important; }
+                .border-vibe-border { border-color: ${borderCol} !important; }
+                .text-vibe-accent { color: ${accent} !important; }
+            `;
+        }
 
         /* META PIXEL TRACKING HELPER */
         function trackPixelEvent(eventName, params = {}) {
@@ -1615,6 +1703,7 @@
         }
 
         async function loadData() {
+            syncDeliveryUI();
             await fetchProductsFromCloud();
             await fetchOrdersFromCloud();
             await fetchReviewsFromCloud();
@@ -1660,10 +1749,12 @@
 
         function getCurrentLiveSiteConfig() {
             return {
-                heroBadge: document.getElementById('heroBadgeText')?.textContent?.trim() || 'Next-Gen Smart Shopping Experience',
+                deliveryFee: getEffectiveDeliveryFee(),
+                globalBadge: globalProductBadge,
+                heroBadge: document.getElementById('heroBadgeText')?.textContent?.trim() || 'Free Delivery Nationwide • Open Parcel',
                 heroTitle: document.getElementById('heroMainHeading')?.innerHTML || 'ELEVATE YOUR <br><span class="text-slate-400">DAILY VIBE</span>',
-                heroSubtitle: document.getElementById('heroSubHeading')?.textContent?.trim() || 'Top Trending Tech, Home Gadgets & Accessories in Pakistan.',
-                announcement: document.getElementById('announcementBannerText')?.textContent?.trim() || '🔥 Flat Rs. 250 Delivery | Only 5–6 Left on Hot Items!',
+                heroSubtitle: document.getElementById('heroSubHeading')?.textContent?.trim() || 'Top Trending Tech, Home Gadgets & Accessories in Pakistan with FREE Delivery.',
+                announcement: document.getElementById('announcementBannerText')?.textContent?.trim() || '🚚 FREE Delivery on All Products | Open Parcel Inspection!',
                 sectionHeading: document.getElementById('productsSectionHeading')?.textContent?.trim() || 'Trending Products',
                 seoTitle: document.getElementById('pageTitleTag')?.textContent?.trim() || 'VibeShop | Premium Store Pakistan',
                 seoDescription: document.getElementById('pageMetaDesc')?.getAttribute('content') || '',
@@ -1698,6 +1789,15 @@
         }
 
         function applyLiveSiteConfigToDOM(cfg = {}) {
+            if (cfg.deliveryFee !== undefined && cfg.deliveryFee !== null && !Number.isNaN(Number(cfg.deliveryFee))) {
+                currentDeliveryFee = Math.max(0, Number(cfg.deliveryFee));
+            }
+            if (cfg.globalBadge !== undefined && cfg.globalBadge !== null) {
+                globalProductBadge = String(cfg.globalBadge).trim() || 'FREE DELIVERY';
+            }
+            if (cfg.theme) {
+                applyThemeColorsToDOM(cfg.theme);
+            }
             if (cfg.heroBadge) document.getElementById('heroBadgeText').innerHTML = `<i class="fa-solid fa-bolt text-amber-400"></i> ${escapeHtml(cfg.heroBadge)}`;
             if (cfg.heroTitle) document.getElementById('heroMainHeading').innerHTML = formatHeroHeadingHtml(cfg.heroTitle);
             if (cfg.heroSubtitle) document.getElementById('heroSubHeading').textContent = cfg.heroSubtitle;
@@ -1713,6 +1813,25 @@
                 document.getElementById('campaignBannerDesc').textContent = cfg.campaign.description || '';
             } else {
                 bannerEl.classList.add('hidden');
+            }
+            syncDeliveryUI();
+            renderStoreGrid();
+            if (selectedProductForDetail) {
+                const idx = products.findIndex(p => p.cloudDocId === selectedProductForDetail.cloudDocId || p.id === selectedProductForDetail.id);
+                if (idx !== -1) {
+                    const p = products[idx];
+                    document.getElementById('detailCustomBadge').innerHTML = `<i class="fa-solid fa-award text-violet-400"></i> ${escapeHtml(getProductBadgeLabel(p))}`;
+                    document.getElementById('detailPrice').innerText = `Rs. ${(Number(p.price) || 0).toLocaleString()}`;
+                    const origEl = document.getElementById('detailOrigPrice');
+                    const origNum = Number(p.originalPrice) || 0;
+                    if (origNum > (Number(p.price) || 0)) {
+                        origEl.textContent = `Rs. ${origNum.toLocaleString()}`;
+                        origEl.classList.remove('hidden');
+                    } else {
+                        origEl.classList.add('hidden');
+                    }
+                    document.getElementById('detailDesc').innerText = p.description || '';
+                }
             }
         }
 
@@ -1866,6 +1985,7 @@
                 const priceNum = Number(p.price) || 0;
                 const origPriceNum = Number(p.originalPrice) || 0;
                 const stockText = getStockLeftBadgeText(p, idx);
+                const badgeText = getProductBadgeLabel(p);
                 const card = document.createElement('div');
                 card.className = 'vibe-3d-card bg-vibe-card rounded-2xl border border-vibe-border overflow-hidden hover:border-slate-400 flex flex-col justify-between group cursor-pointer relative';
                 card.onclick = () => openProductDetail(p.cloudDocId || p.id);
@@ -1874,7 +1994,7 @@
                 card.innerHTML = `
                     <div>
                         <div class="aspect-square bg-black relative overflow-hidden border-b border-vibe-border">
-                            <span class="absolute top-1.5 left-1.5 sm:top-2 sm:left-2 z-10 bg-rose-600 text-white text-[8px] sm:text-[9px] font-black uppercase px-1.5 sm:px-2 py-0.5 rounded-full shadow">🔥 Hot</span>
+                            <span class="absolute top-1.5 left-1.5 sm:top-2 sm:left-2 z-10 bg-emerald-600 text-white text-[8px] sm:text-[9px] font-black uppercase px-1.5 sm:px-2 py-0.5 rounded-full shadow">${escapeHtml(badgeText)}</span>
                             <span class="absolute top-1.5 right-1.5 sm:top-2 sm:right-2 z-10 bg-amber-400 text-black text-[8px] sm:text-[9px] font-black uppercase px-1.5 sm:px-2 py-0.5 rounded-full shadow">${escapeHtml(stockText)}</span>
                             <img src="${firstMedia.url}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
                         </div>
@@ -1908,6 +2028,7 @@
             selectedProductForDetail = product;
 
             const priceNum = Number(product.price) || 0;
+            const origPriceNum = Number(product.originalPrice) || 0;
             trackPixelEvent('ViewContent', {
                 content_name: product.title || 'Product',
                 content_category: product.category || 'General',
@@ -1918,11 +2039,20 @@
             });
 
             document.getElementById('detailCategory').innerText = product.category || 'General';
+            document.getElementById('detailCustomBadge').innerHTML = `<i class="fa-solid fa-award text-violet-400"></i> ${escapeHtml(getProductBadgeLabel(product))}`;
             document.getElementById('detailStockLeftBadge').innerHTML = `<i class="fa-solid fa-bolt text-amber-400"></i> ${escapeHtml(getStockLeftBadgeText(product, prodIndex))}`;
-            document.getElementById('detailSoldBadge').innerHTML = `<i class="fa-solid fa-fire-flame-curved text-emerald-400"></i> ${escapeHtml(getProductSoldLabel(product))}`;
+            document.getElementById('detailSoldBadge').innerHTML = `<i class="fa-solid fa-fire-flame-curved text-sky-400"></i> ${escapeHtml(getProductSoldLabel(product))}`;
             document.getElementById('detailTitle').innerText = product.title || '';
             document.getElementById('detailPrice').innerText = `Rs. ${priceNum.toLocaleString()}`;
+            const origEl = document.getElementById('detailOrigPrice');
+            if (origPriceNum > priceNum) {
+                origEl.textContent = `Rs. ${origPriceNum.toLocaleString()}`;
+                origEl.classList.remove('hidden');
+            } else {
+                origEl.classList.add('hidden');
+            }
             document.getElementById('detailDesc').innerText = product.description || '';
+            syncDeliveryUI();
 
             renderDetailMediaGallery(product.mediaList);
             renderProductDetailReviews(product);
@@ -2128,9 +2258,8 @@
                     </div>
                 `;
             });
-            document.getElementById('shippingProgressText').innerText = 'Flat Rs. 250 Delivery • Zero COD Fee';
-            document.getElementById('shippingPercent').innerText = 'Flat';
-            const delivFee = BASE_DELIVERY_FEE + (currentPaymentMethod === 'COD' ? COD_EXTRA_FEE : 0);
+            syncDeliveryUI();
+            const delivFee = getEffectiveDeliveryFee() + (currentPaymentMethod === 'COD' ? COD_EXTRA_FEE : 0);
             document.getElementById('cartGrandTotal').innerText = `Rs. ${(subtotal + delivFee).toLocaleString()}`;
         }
 
@@ -2142,9 +2271,9 @@
         function updateCheckoutTotals() {
             let items = checkoutItem ? [checkoutItem] : cart;
             let subtotal = items.reduce((sum, item) => sum + ((Number(item.price) || 0) * (item.qty || 1)), 0);
-            let delivery = BASE_DELIVERY_FEE + (currentPaymentMethod === 'COD' ? COD_EXTRA_FEE : 0);
+            let delivery = getEffectiveDeliveryFee() + (currentPaymentMethod === 'COD' ? COD_EXTRA_FEE : 0);
             document.getElementById('checkoutSubtotal').innerText = `Rs. ${subtotal.toLocaleString()}`;
-            document.getElementById('checkoutDeliveryFee').innerText = `Rs. ${delivery.toLocaleString()}`;
+            document.getElementById('checkoutDeliveryFee').innerText = delivery === 0 ? 'FREE (Rs. 0)' : `Rs. ${delivery.toLocaleString()}`;
             document.getElementById('checkoutGrandTotal').innerText = `Rs. ${(subtotal + delivery).toLocaleString()}`;
         }
 
@@ -2167,7 +2296,7 @@
             e.preventDefault();
             let itemsToOrder = checkoutItem ? [checkoutItem] : [...cart];
             let subtotal = itemsToOrder.reduce((sum, item) => sum + ((Number(item.price) || 0) * (item.qty || 1)), 0);
-            let delivery = BASE_DELIVERY_FEE + (currentPaymentMethod === 'COD' ? COD_EXTRA_FEE : 0);
+            let delivery = getEffectiveDeliveryFee() + (currentPaymentMethod === 'COD' ? COD_EXTRA_FEE : 0);
             let totalProfit = itemsToOrder.reduce((sum, item) => sum + (((Number(item.price) || 0) - (Number(item.costPrice) || 0)) * (item.qty || 1)), 0);
 
             const newOrder = {
@@ -2226,6 +2355,7 @@
             document.getElementById('editProdStockLeft').value = getProductStockLeft(p, idx);
             document.getElementById('editProdSold').value = getProductSoldLabel(p);
             document.getElementById('editProdCat').value = p.category || 'Home & Kitchen';
+            document.getElementById('editProdBadge').value = p.badge || '';
             document.getElementById('editProdDesc').value = p.description || '';
             document.getElementById('editProductModal').classList.remove('hidden');
         }
@@ -2247,6 +2377,7 @@
                 stockLeft: stockVal,
                 soldCount: (document.getElementById('editProdSold').value || '1.1k+ Sold').trim(),
                 category: document.getElementById('editProdCat').value,
+                badge: (document.getElementById('editProdBadge').value || '').trim(),
                 description: document.getElementById('editProdDesc').value
             };
 
@@ -2304,6 +2435,7 @@
                     costPrice: parseFloat(document.getElementById('newProdCost').value) || 0,
                     stockLeft: stockVal,
                     soldCount: (document.getElementById('newProdSold').value || '1.1k+ Sold').trim(),
+                    badge: (document.getElementById('newProdBadge')?.value || '').trim(),
                     mediaList,
                     description: document.getElementById('newProdDesc').value,
                     active: true
@@ -2421,7 +2553,7 @@
                 const prodKey = p.cloudDocId || p.id;
                 adminProdTable.innerHTML += `
                     <tr class="hover:bg-vibe-border/40">
-                        <td class="p-3 font-bold text-white">${escapeHtml(p.title || '')}</td>
+                        <td class="p-3 font-bold text-white">${escapeHtml(p.title || '')} <span class="ml-1 bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[9px] px-1.5 py-0.5 rounded">${escapeHtml(getProductBadgeLabel(p))}</span></td>
                         <td class="p-3 text-slate-400">${escapeHtml(p.category || '')}</td>
                         <td class="p-3 font-mono text-white">Rs. ${(Number(p.price) || 0).toLocaleString()} <span class="text-[10px] text-amber-400 block">${escapeHtml(getStockLeftBadgeText(p, idx))}</span></td>
                         <td class="p-3 text-center space-x-1.5">
@@ -2507,10 +2639,11 @@
         }
 
         function buildStoreContextSummary() {
+            const fee = getEffectiveDeliveryFee();
             const prodSummary = products.length > 0
-                ? products.slice(0, 20).map((p, idx) => `- ${p.title} | ${getStockLeftBadgeText(p, idx)} | Price: Rs. ${Number(p.price) || 0}`).join('\n')
+                ? products.slice(0, 20).map((p, idx) => `- ${p.title} | Badge: ${getProductBadgeLabel(p)} | ${getStockLeftBadgeText(p, idx)} | Price: Rs. ${Number(p.price) || 0}`).join('\n')
                 : 'No products currently listed.';
-            return `Store: VibeShop Pakistan | Delivery: Flat Rs. 250, Zero COD Fee, Open Parcel Inspection Allowed.\nProducts:\n${prodSummary}`;
+            return `Store: VibeShop Pakistan | Delivery: ${fee === 0 ? 'FREE on All Products' : `Rs. ${fee}`}, Zero COD Fee, Open Parcel Inspection Allowed.\nProducts:\n${prodSummary}`;
         }
 
         async function callLumenWorker({ prompt, mode = 'customer', history = [], imageData = null }) {
@@ -2561,7 +2694,7 @@
             }
         }
 
-        /* LUMEN ADMIN IMAGE ATTACHMENT, APPROVAL & ROLLBACK */
+        /* LUMEN ADMIN IMAGE ATTACHMENT, FULL CUSTOMIZATION APPROVAL & ROLLBACK */
         async function handleLumenAdminImageSelect(e) {
             const file = e.target.files?.[0];
             if (!file) return;
@@ -2592,33 +2725,117 @@
             localStorage.setItem('lumen_activity_logs', JSON.stringify(lumenActivityLogs));
         }
 
+        function extractCustomBadgeText(rawPrompt = '') {
+            const quoted = rawPrompt.match(/["']([^"']{2,28})["']/);
+            if (quoted) return quoted[1].trim();
+            const badgeMatch = rawPrompt.match(/(?:badge|tag|label)\s+(?:mein|main|me|for|as|lagao|laga do|banao|set)?\s*[:\-]?\s*([a-zA-Z0-9\s&!+%-]{2,24})/i);
+            if (badgeMatch) {
+                return badgeMatch[1]
+                    .replace(/\b(laga\s*do|lagao|banao|kar\s*do|add\s*karo|set\s*karo|sab\s*products?\s*par|all\s*products?\s*par|par)\b/gi, '')
+                    .trim();
+            }
+            return '';
+        }
+
         function buildPlanConfigPatch(promptText = '', replyText = '') {
             const combined = `${promptText} ${replyText}`.trim();
             const lower = combined.toLowerCase();
-            const patch = {};
+            const patch = { productUpdates: [] };
 
+            // 1. Delivery fee customization (free delivery or numeric Rs.)
+            if (lower.includes('free delivery') || (lower.includes('delivery') && lower.includes('free'))) {
+                patch.deliveryFee = 0;
+                patch.announcement = '🚚 FREE Delivery on All Products | Open Parcel Inspection!';
+                patch.heroBadge = 'Free Delivery Nationwide • Open Parcel';
+            } else {
+                const delivRsMatch = combined.match(/delivery\s*(?:fee|charges?)?\s*(?:rs\.?|pkr)?\s*(\d{1,4})/i);
+                if (delivRsMatch) {
+                    const feeVal = Math.max(0, Number(delivRsMatch[1]));
+                    patch.deliveryFee = feeVal;
+                    patch.announcement = feeVal === 0
+                        ? '🚚 FREE Delivery on All Products | Open Parcel Inspection!'
+                        : `🚚 Flat Rs. ${feeVal} Delivery Across Pakistan | Open Parcel Inspection!`;
+                }
+            }
+
+            // 2. All products discount / price adjustment
             const discountMatch = combined.match(/(\d{1,2})\s*%/);
-            if (discountMatch && (lower.includes('discount') || lower.includes('offer') || lower.includes('sale') || lower.includes('campaign'))) {
-                const pct = discountMatch[1];
-                patch.announcement = `🔥 ${pct}% Special Sale Active on VibeShop | Flat Rs. 250 Delivery!`;
+            if (discountMatch && (lower.includes('discount') || lower.includes('off') || lower.includes('sale') || lower.includes('price') || lower.includes('kam'))) {
+                const pct = Math.min(90, Math.max(1, Number(discountMatch[1])));
+                patch.announcement = `🔥 ${pct}% Off Sale Active | ${patch.deliveryFee === 0 ? 'FREE Delivery on All Products!' : 'Open Parcel Inspection!'}`;
                 patch.campaign = {
                     active: true,
                     badge: `${pct}% Off Sale`,
-                    title: `${pct}% Limited-Time Store Offer`,
-                    description: `Selected trending items par ${pct}% special discount aur open parcel inspection available hai.`
+                    title: `${pct}% Storewide Offer`,
+                    description: `Sab products par ${pct}% discount aur ${patch.deliveryFee === 0 ? 'FREE delivery' : 'fast dispatch'} available hai.`
                 };
-            } else if (lower.includes('hero') || lower.includes('banner')) {
-                patch.heroBadge = 'Curated Trending Picks • VibeShop';
-                patch.heroSubtitle = 'Smart Home & Trending Lifestyle Essentials Across Pakistan.';
-            } else if (lower.includes('announcement') || lower.includes('offer') || lower.includes('campaign')) {
-                patch.campaign = {
-                    active: true,
-                    badge: 'Featured Offer',
-                    title: 'VibeShop Special Deal',
-                    description: combined.slice(0, 140)
-                };
+                products.forEach((p, idx) => {
+                    const basePrice = Number(p.originalPrice) > Number(p.price) ? Number(p.originalPrice) : (Number(p.price) || 0);
+                    if (basePrice > 0) {
+                        const discountedPrice = Math.max(1, Math.round(basePrice * (1 - pct / 100)));
+                        patch.productUpdates.push({
+                            key: p.cloudDocId || p.id || String(idx),
+                            originalPrice: basePrice,
+                            price: discountedPrice
+                        });
+                    }
+                });
             }
+
+            // 3. Product badges customization
+            if (lower.includes('badge') || lower.includes('tag')) {
+                const extractedBadge = extractCustomBadgeText(promptText) || (lower.includes('free delivery') ? 'FREE DELIVERY' : 'TOP PICK');
+                patch.globalBadge = extractedBadge;
+                products.forEach((p, idx) => {
+                    patch.productUpdates.push({
+                        key: p.cloudDocId || p.id || String(idx),
+                        badge: extractedBadge
+                    });
+                });
+            }
+
+            // 4. Product descriptions customization
+            if (lower.includes('description') || lower.includes('desc')) {
+                products.forEach((p, idx) => {
+                    const title = (p.title || 'Product').trim();
+                    const proDesc = `${title} — Premium quality with open parcel inspection and nationwide dispatch.\n• Tested & verified quality\n• Fast delivery across Pakistan\n• Reliable customer support`;
+                    patch.productUpdates.push({
+                        key: p.cloudDocId || p.id || String(idx),
+                        description: proDesc
+                    });
+                });
+            }
+
+            // 5. Theme & banner customization
+            if (lower.includes('theme') || lower.includes('color') || lower.includes('emerald') || lower.includes('gold') || lower.includes('royal')) {
+                if (lower.includes('emerald') || lower.includes('green')) {
+                    patch.theme = { accent: '#34d399', cardBg: '#0f1715', borderCol: '#1f3a32' };
+                } else if (lower.includes('gold') || lower.includes('amber')) {
+                    patch.theme = { accent: '#fbbf24', cardBg: '#17150f', borderCol: '#38301c' };
+                } else {
+                    patch.theme = { accent: '#38bdf8', cardBg: '#10151d', borderCol: '#223047' };
+                }
+            }
+
+            if (lower.includes('hero') || lower.includes('banner')) {
+                patch.heroBadge = patch.heroBadge || 'Curated Trending Picks • VibeShop';
+                patch.heroSubtitle = 'Smart Home & Trending Lifestyle Essentials Across Pakistan with FREE Delivery.';
+            }
+
             return patch;
+        }
+
+        function applyProductUpdatesToState(updates = []) {
+            if (!Array.isArray(updates) || updates.length === 0) return;
+            updates.forEach(upd => {
+                const prod = products.find(p => (p.cloudDocId || p.id) === upd.key);
+                if (!prod) return;
+                if (upd.price !== undefined) prod.price = upd.price;
+                if (upd.originalPrice !== undefined) prod.originalPrice = upd.originalPrice;
+                if (upd.badge !== undefined) prod.badge = upd.badge;
+                if (upd.description !== undefined) prod.description = upd.description;
+                if (upd.stockLeft !== undefined) prod.stockLeft = upd.stockLeft;
+            });
         }
 
         async function approveLumenPlan(planId) {
@@ -2626,13 +2843,24 @@
             if (idx === -1) return;
             const plan = lumenPendingApprovals[idx];
             const prevConfig = getCurrentLiveSiteConfig();
+            const prevProductsSnapshot = products.map(p => ({
+                key: p.cloudDocId || p.id,
+                price: p.price,
+                originalPrice: p.originalPrice,
+                badge: p.badge,
+                description: p.description,
+                stockLeft: p.stockLeft
+            }));
+
             const patch = buildPlanConfigPatch(plan.summary || '', plan.reply || '');
             const nextConfig = {
                 ...prevConfig,
                 ...patch,
-                campaign: patch.campaign ? { ...prevConfig.campaign, ...patch.campaign } : prevConfig.campaign
+                campaign: patch.campaign ? { ...prevConfig.campaign, ...patch.campaign } : prevConfig.campaign,
+                theme: patch.theme ? { ...(prevConfig.theme || {}), ...patch.theme } : prevConfig.theme
             };
 
+            applyProductUpdatesToState(patch.productUpdates || []);
             applyLiveSiteConfigToDOM(nextConfig);
             localStorage.setItem('lumen_live_site_config', JSON.stringify(nextConfig));
             try { await db.collection('lumen_config').doc('live_site').set(nextConfig, { merge: true }); } catch (_) {}
@@ -2643,13 +2871,14 @@
                 title: plan.title || 'Admin Plan',
                 summary: plan.summary || '',
                 previousConfig: prevConfig,
+                previousProducts: prevProductsSnapshot,
                 appliedAt: new Date().toLocaleTimeString()
             });
 
             localStorage.setItem('lumen_pending_approvals', JSON.stringify(lumenPendingApprovals));
             localStorage.setItem('lumen_applied_changes', JSON.stringify(lumenAppliedChanges));
             addLumenActivityLog('Approved', (plan.title || 'Admin Plan').slice(0, 45));
-            renderLumenAdminHub();
+            renderAdminDashboard();
         }
 
         function rejectLumenPlan(planId) {
@@ -2666,6 +2895,9 @@
             const idx = lumenAppliedChanges.findIndex(item => item.id === changeId);
             if (idx === -1) return;
             const entry = lumenAppliedChanges[idx];
+            if (Array.isArray(entry.previousProducts)) {
+                applyProductUpdatesToState(entry.previousProducts);
+            }
             if (entry.previousConfig) {
                 applyLiveSiteConfigToDOM(entry.previousConfig);
                 localStorage.setItem('lumen_live_site_config', JSON.stringify(entry.previousConfig));
@@ -2674,7 +2906,7 @@
             lumenAppliedChanges.splice(idx, 1);
             localStorage.setItem('lumen_applied_changes', JSON.stringify(lumenAppliedChanges));
             addLumenActivityLog('Rolled Back', (entry.title || 'Change').slice(0, 45));
-            renderLumenAdminHub();
+            renderAdminDashboard();
         }
 
         async function handleLumenAdminCommand(e) {
@@ -2696,6 +2928,7 @@
             replyBox.textContent = attachedImgToSend ? 'Lumen pic dekh kar plan bana raha hai...' : 'Lumen plan bana raha hai...';
             submitBtn.disabled = true;
 
+            let replyText = `Plan ready for approval: "${effectivePrompt}". Approve dabane par yeh store aur products par apply hoga.`;
             try {
                 const { reply } = await callLumenWorker({
                     prompt: effectivePrompt,
@@ -2703,13 +2936,17 @@
                     history: [],
                     imageData: attachedImgToSend
                 });
-                replyBox.textContent = reply;
+                if (reply) replyText = reply;
+            } catch (err) {
+                replyText = `Local plan ready (${err.message}). Aapke Approve karne par yeh change apply hoga.`;
+            } finally {
+                replyBox.textContent = replyText;
                 lumenPendingApprovals.unshift({
                     id: 'appr-' + Date.now(),
                     title: attachedImgToSend ? `Admin Plan (With Pic: ${attachedImgName})` : 'Admin Plan',
-                    placement: 'Store',
+                    placement: 'Store & Products',
                     summary: effectivePrompt,
-                    reply,
+                    reply: replyText,
                     imageData: attachedImgToSend,
                     createdAt: new Date().toLocaleTimeString()
                 });
@@ -2718,9 +2955,6 @@
                 input.value = '';
                 clearLumenAdminImage();
                 renderLumenAdminHub();
-            } catch (err) {
-                replyBox.textContent = `Error: ${err.message}`;
-            } finally {
                 submitBtn.disabled = false;
             }
         }
